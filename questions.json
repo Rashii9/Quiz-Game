@@ -1,0 +1,163 @@
+{
+  "GK": [
+    {
+      "question": "Which is the largest planet in our solar system?",
+      "options": ["Earth", "Jupiter", "Mars", "Saturn"],
+      "answer": "Jupiter"
+    },
+    {
+      "question": "Who wrote 'The Discovery of India'?",
+      "options": ["Mahatma Gandhi", "Jawaharlal Nehru", "Rabindranath Tagore", "Sardar Patel"],
+      "answer": "Jawaharlal Nehru"
+    },
+    {
+      "question": "What is the capital of Australia?",
+      "options": ["Sydney", "Canberra", "Melbourne", "Perth"],
+      "answer": "Canberra"
+    },
+    {
+      "question": "Which country is known as the Land of the Rising Sun?",
+      "options": ["China", "Japan", "Thailand", "India"],
+      "answer": "Japan"
+    },
+    {
+      "question": "Who was the first President of the United States?",
+      "options": ["Abraham Lincoln", "George Washington", "John Adams", "Thomas Jefferson"],
+      "answer": "George Washington"
+    },
+    {
+      "question": "Which is the smallest continent by area?",
+      "options": ["Europe", "Australia", "Antarctica", "South America"],
+      "answer": "Australia"
+    },
+    {
+      "question": "What is the national currency of the United Kingdom?",
+      "options": ["Dollar", "Pound Sterling", "Euro", "Franc"],
+      "answer": "Pound Sterling"
+    },
+    {
+      "question": "Who invented the telephone?",
+      "options": ["Alexander Graham Bell", "Thomas Edison", "Nikola Tesla", "James Watt"],
+      "answer": "Alexander Graham Bell"
+    },
+    {
+      "question": "Which ocean is the largest?",
+      "options": ["Atlantic", "Indian", "Arctic", "Pacific"],
+      "answer": "Pacific"
+    },
+    {
+      "question": "Which country hosted the 2016 Summer Olympics?",
+      "options": ["China", "Brazil", "UK", "Russia"],
+      "answer": "Brazil"
+    }
+  ],
+  "Maths": [
+    {
+      "question": "What is 12 × 8?",
+      "options": ["96", "86", "108", "112"],
+      "answer": "96"
+    },
+    {
+      "question": "The square root of 144 is?",
+      "options": ["10", "12", "14", "16"],
+      "answer": "12"
+    },
+    {
+      "question": "What is the value of π (up to 2 decimal places)?",
+      "options": ["3.12", "3.14", "3.15", "3.16"],
+      "answer": "3.14"
+    },
+    {
+      "question": "If a triangle has sides 3, 4, 5, it is a:",
+      "options": ["Right-angled triangle", "Equilateral triangle", "Isosceles triangle", "Scalene triangle"],
+      "answer": "Right-angled triangle"
+    },
+    {
+      "question": "What is 25% of 200?",
+      "options": ["25", "50", "75", "100"],
+      "answer": "50"
+    },
+    {
+      "question": "Simplify: (3² × 2) + 4",
+      "options": ["22", "18", "20", "25"],
+      "answer": "22"
+    },
+    {
+      "question": "What is the next prime number after 7?",
+      "options": ["9", "10", "11", "13"],
+      "answer": "11"
+    },
+    {
+      "question": "If 5x = 20, what is x?",
+      "options": ["2", "3", "4", "5"],
+      "answer": "4"
+    },
+    {
+      "question": "Convert 0.75 into a fraction.",
+      "options": ["3/5", "3/4", "2/3", "1/2"],
+      "answer": "3/4"
+    },
+    {
+      "question": "What is 15²?",
+      "options": ["200", "210", "225", "230"],
+      "answer": "225"
+    }
+  ],
+  "Programming": [
+    {
+      "question": "Which language is known as the 'mother of all languages'?",
+      "options": ["C", "Java", "Python", "Assembly"],
+      "answer": "C"
+    },
+    {
+      "question": "What does HTML stand for?",
+      "options": [
+        "Hyperlinks and Text Markup Language",
+        "Hyper Text Markup Language",
+        "Home Tool Markup Language",
+        "Hyper Tool Markup Language"
+      ],
+      "answer": "Hyper Text Markup Language"
+    },
+    {
+      "question": "Which keyword is used to define a function in Python?",
+      "options": ["func", "def", "function", "define"],
+      "answer": "def"
+    },
+    {
+      "question": "Which data structure works on the principle of FIFO?",
+      "options": ["Stack", "Queue", "Linked List", "Tree"],
+      "answer": "Queue"
+    },
+    {
+      "question": "Which company developed Java?",
+      "options": ["Microsoft", "Sun Microsystems", "Google", "IBM"],
+      "answer": "Sun Microsystems"
+    },
+    {
+      "question": "What is the extension of Python files?",
+      "options": [".pt", ".pyt", ".py", ".p"],
+      "answer": ".py"
+    },
+    {
+      "question": "Which operator is used for exponentiation in Python?",
+      "options": ["^", "**", "pow", "exp"],
+      "answer": "**"
+    },
+    {
+      "question": "In C, which header file is needed for printf()?",
+      "options": ["stdlib.h", "stdio.h", "string.h", "math.h"],
+      "answer": "stdio.h"
+    },
+    {
+      "question": "What is the default value of an uninitialized int variable in Java?",
+      "options": ["0", "null", "undefined", "garbage value"],
+      "answer": "0"
+    },
+    {
+      "question": "Which symbol is used to start a comment in Python?",
+      "options": ["//", "#", "/*", "--"],
+      "answer": "#"
+    }
+  ]
+}
